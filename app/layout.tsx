@@ -6,6 +6,7 @@ import { Footer } from "./components/footer";
 import { AnnouncementBar } from "./components/announcement-bar";
 import { JsonLd } from "./components/json-ld";
 import { DentistSchema } from "./components/dentist-schema";
+import { MetaPixel } from "./components/meta-pixel";
 import Script from "next/script";
 
 import { baseMetadata, organizationJsonLd, websiteJsonLd } from "./lib/seo";
@@ -90,6 +91,7 @@ export default function RootLayout({
           />
         </noscript>
         {/* End Google Tag Manager (noscript) */}
+        <MetaPixel />
         <Header />
         <AnnouncementBar />
         <main>{children}</main>
