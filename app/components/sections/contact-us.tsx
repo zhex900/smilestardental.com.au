@@ -30,6 +30,7 @@ const DEFAULT_IMAGE_ALT =
 
 declare global {
   interface Window {
+    dataLayer?: unknown[];
     turnstile?: {
       reset: (container?: string | HTMLElement) => void;
       render: (
@@ -117,6 +118,19 @@ export function ContactUs({
       });
       setForm({ name: "", email: "", question: "" });
       resetTurnstile();
+
+      // Track confirmed submissions only; never include the visitor's form data.
+      // Analytics failures must not turn a successful submission into an error.
+      try {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: "contact_form_submit",
+          form_id: id,
+          page_path: window.location.pathname,
+        });
+      } catch (trackingError) {
+        console.warn("[contact-us] tracking event failed", trackingError);
+      }
     } catch (err) {
       console.error("[contact-us] submit failed", err);
       setStatus({
