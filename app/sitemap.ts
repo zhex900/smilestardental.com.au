@@ -65,6 +65,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 0.8,
     },
+    {
+      url: absUrl("/privacy-policy"),
+      lastModified: fileMTime("privacy-policy/page.tsx"),
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
   ];
 
   const blogPages: MetadataRoute.Sitemap = getAllBlogListCards().map((post) => {
