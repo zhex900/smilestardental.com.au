@@ -156,7 +156,7 @@ export function Footer() {
             <div className="flex flex-col md:flex-row items-center justify-between">
               <p className="mb-4 md:mb-0">{copyright}</p>
               <Link
-                href="/privacy-policy"
+                href="/terms-of-service"
                 className="underline-offset-4 hover:underline focus-visible:underline"
               >
                 Privacy Policy

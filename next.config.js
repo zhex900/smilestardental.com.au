@@ -23,6 +23,16 @@ const nextConfig = {
   },
   trailingSlash: false,
 
+  async redirects() {
+    return [
+      {
+        source: "/privacy-policy",
+        destination: "/terms-of-service",
+        permanent: true,
+      },
+    ];
+  },
+
   async headers() {
     const securityHeaders = [
       // Block MIME sniffing so browsers respect declared Content-Type.

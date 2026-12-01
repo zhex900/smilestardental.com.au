@@ -6,7 +6,7 @@ export const metadata: Metadata = buildMetadata({
   title: "Privacy Policy",
   description:
     "Read Smile Star Dental’s privacy policy to learn how we collect, use, retain and protect personal information.",
-  path: "/privacy-policy",
+  path: "/terms-of-service",
 });
 
 export default function PrivacyPolicy() {

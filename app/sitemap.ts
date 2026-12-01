@@ -66,8 +66,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: absUrl("/privacy-policy"),
-      lastModified: fileMTime("privacy-policy/page.tsx"),
+      url: absUrl("/terms-of-service"),
+      lastModified: fileMTime("terms-of-service/page.tsx"),
       changeFrequency: "yearly",
       priority: 0.3,
     },
