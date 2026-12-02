@@ -67,7 +67,7 @@ export default function PrivacyPolicy() {
             </p>
             <p>
               This policy is effective as of{" "}
-              <time dateTime="2026-12-03">3 December 2026</time>.
+              <time dateTime="2026-12-02">2 December 2026</time>.
             </p>
           </div>
         </article>
