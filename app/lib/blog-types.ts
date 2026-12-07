@@ -1,3 +1,5 @@
+import type { FaqItem } from "./seo";
+
 export type BlogFrontmatter = {
   title: string;
   excerpt?: string;
@@ -16,6 +18,8 @@ export type BlogFrontmatter = {
   tags?: string[];
   authorBio?: string;
   relatedSlugs?: string[];
+  /** Optional FAQPage schema. Q&As must also appear in the article body. */
+  faq?: FaqItem[];
 };
 
 export type RelatedPostCard = {

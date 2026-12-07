@@ -11,6 +11,7 @@ import {
   blogPostingJsonLd,
   breadcrumbJsonLd,
   buildMetadata,
+  faqPageJsonLd,
 } from "@/lib/seo";
 
 type PageProps = { params: Promise<{ slug: string }> };
@@ -111,6 +112,9 @@ export default async function BlogPostPage({ params }: PageProps) {
           { name: frontmatter.title, path: `/blogs/${slug}` },
         ])}
       />
+      {frontmatter.faq && frontmatter.faq.length > 0 ? (
+        <JsonLd data={faqPageJsonLd(frontmatter.faq)} />
+      ) : null}
       <BlogPostShell post={frontmatter} relatedPosts={relatedPosts}>
         <MDXRemote
           source={content}
