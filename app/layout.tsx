@@ -18,7 +18,12 @@ const poppins = Poppins({
   display: "swap",
 });
 
-export const metadata: Metadata = baseMetadata;
+export const metadata: Metadata = {
+  ...baseMetadata,
+  verification: {
+    google: "vJ3U35hcIO7f-k3G8B3UUyDIovq-uOJ-teQ-WDWMSjc",
+  },
+};
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -78,6 +83,7 @@ export default function RootLayout({
           `}
         </Script>
         {/* End Google Tag Manager */}
+        
       </head>
       <body>
         {/* Google Tag Manager (noscript) */}
